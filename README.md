@@ -388,13 +388,7 @@ aws ecs update-service \
 - [AWS 部署指南](docs/AWS_DEPLOYMENT_GUIDE.md) - 完整的 AWS ECS 部署方案
 - [故障排除指南](MAINTENANCE.md) - 常见问题和解决方案
 
-## 🤝 贡献指南
 
-1. Fork 项目
-2. 创建功能分支 (`git checkout -b feature/AmazingFeature`)
-3. 提交更改 (`git commit -m 'Add some AmazingFeature'`)
-4. 推送到分支 (`git push origin feature/AmazingFeature`)
-5. 开启 Pull Request
 
 ## 📄 许可证
 
