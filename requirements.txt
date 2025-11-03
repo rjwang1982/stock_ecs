@@ -1,0 +1,25 @@
+# 股票技术分析 API - Docker 容器依赖
+# 作者: RJ.Wang
+# 邮箱: wangrenjun@gmail.com
+# 创建时间: 2025-11-02
+# 说明: 最小化依赖，固定版本号确保构建一致性
+
+# Web 框架
+Flask==3.0.0
+Flask-CORS==4.0.0
+
+# 数据处理（股票分析核心）
+pandas>=2.2.0
+numpy>=1.26.0
+
+# 股票数据源
+akshare>=1.12.0
+
+# HTTP 请求
+requests==2.31.0
+
+# 日期处理
+python-dateutil==2.8.2
+
+# 时区处理（akshare 依赖）
+pytz==2023.3

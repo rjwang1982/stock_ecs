@@ -1,0 +1,14 @@
+[
+  {
+    "ParameterKey": "ProjectName",
+    "ParameterValue": "stock-analysis-api"
+  },
+  {
+    "ParameterKey": "Environment", 
+    "ParameterValue": "prod"
+  },
+  {
+    "ParameterKey": "ValidTokens",
+    "ParameterValue": "xue123,xue1234"
+  }
+]
