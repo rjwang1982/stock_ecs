@@ -6,7 +6,7 @@
 
 # Web 框架
 Flask==3.0.0
-Flask-CORS==4.0.0
+Flask-CORS==6.0.0
 
 # 数据处理（股票分析核心）
 pandas>=2.2.0
