@@ -16,7 +16,7 @@ numpy>=1.26.0
 akshare>=1.12.0
 
 # HTTP 请求
-requests==2.31.0
+requests==2.33.0
 
 # 日期处理
 python-dateutil==2.8.2
